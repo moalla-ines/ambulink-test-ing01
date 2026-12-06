@@ -1,4 +1,3 @@
-# graph.py
 import networkx as nx
 
 def travel_time_matrix(G, ambulances, calls):
