@@ -1,12 +1,5 @@
-# main.py
-"""AmbuLink – Test PFE ING-01 : affectation de 10 appels d'urgence à 5 ambulances.
+# main.py – AmbuLink : test d'affectation d'ambulances à des appels d'urgence
 
-Étapes :
-1. Génération d'une ville fictive (graphe en grille) et des données (ambulances, appels).
-2. Calcul des temps de trajet les plus courts avec Dijkstra.
-3. Affectation avec deux méthodes : gloutonne et algorithme hongrois (par vagues).
-4. Comparaison des résultats et visualisation des itinéraires.
-"""
 from data import build_city, generate_data
 from graph import travel_time_matrix
 from dispatch import greedy_dispatch, hungarian_dispatch, evaluate

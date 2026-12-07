@@ -1,4 +1,3 @@
-# benchmark.py
 """Compare les deux méthodes sur de nombreuses villes et situations aléatoires différentes."""
 import sys
 import matplotlib.pyplot as plt
